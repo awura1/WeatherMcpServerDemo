@@ -1,0 +1,20 @@
+{
+  "inputs": [],
+  "servers": {
+    "weather-mcp-server": {
+      "type": "stdio",
+      "command": "dotnet",
+      "args": [
+        "run",
+        "--project",
+        "C:\\Users\\bmaha\\source\\repos\\WeatherMcpServerDemo\\WeatherMcpServerDemo", //provide directory from your local machine
+        "--no-build"
+      ],
+      "env": {
+        "ENVIRONMENT": "Development",
+        "OpenWeatherMap__Uri": "https://api.openweathermap.org/data/2.5/",
+        "OpenWeatherMap__ApiKey": "provide_your_api_key"
+      }
+    }
+  }
+}
